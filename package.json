@@ -1,0 +1,54 @@
+{
+  "name": "MiniMax Balance",
+  "author": "zhcong",
+  "version": "1.0.0",
+  "keywords": [
+    "balance",
+    "minimax",
+    "llm"
+  ],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "MiniMax Balance",
+    "uuid": "e2e79639-e541-4801-a09f-afb0367194c0",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "aplite",
+      "basalt",
+      "chalk",
+      "diorite",
+      "emery"
+    ],
+    "capabilities": ["configurable"],
+    "watchapp": {
+      "watchface": false
+    },
+    "messageKeys": [
+      "KEY_STATUS",
+      "KEY_REQUEST",
+      "KEY_INTERVAL_PCT",
+      "KEY_WEEKLY_PCT",
+      "KEY_INTERVAL_TIME",
+      "KEY_WEEKLY_TIME",
+      "KEY_RESET_TIME",
+      "KEY_THEME"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "bitmap",
+          "menuIcon": true,
+          "name": "MENU_ICON",
+          "file": "icon.png"
+        },
+        {
+          "type": "bitmap",
+          "name": "LOGO",
+          "file": "logo.png"
+        }
+      ]
+    }
+  }
+}
