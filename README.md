@@ -1,5 +1,5 @@
 # MiniMax Balance
-
+install: [jump to peeble store](https://apps.repebble.com/minimax-balance_d905c29fb79d436f803a64df)  
 A Pebble watch app that displays MiniMax Code Plan usage balance.
 
 <table><tr><td><img src="screenshot.png" width="144"></td><td><img src="screenshot1.png" width="144"></td></tr></table>
